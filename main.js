@@ -3,6 +3,8 @@
 const response = await fetch('/data.json')
 const items = await response.json()
 
+
+
 document.querySelector('#summary').textContent = `มีอุปกรณ์ ${items.length} รายการ`
 
 // CP5: ให้ AI เขียนโค้ดต่อจากบรรทัดนี้
