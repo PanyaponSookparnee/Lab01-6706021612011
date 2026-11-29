@@ -1,0 +1,2 @@
+const name = "ปั่น"
+document.querySelector('#greeting').textContent = 'ยินดีต้อนรับ ดูแลโดย ${name}'
